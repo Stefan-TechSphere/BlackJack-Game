@@ -1,19 +1,38 @@
 # Blackjack Game
 
-A fun and simple Blackjack game built while learning JavaScript. This project helped me understand game logic, DOM manipulation, and event handling.
+A small browser-based Blackjack game built as a JavaScript learning project.
 
-## Features
-- Player vs dealer gameplay
-- Basic game logic
-- Interactive UI
+## Overview
 
-## Technologies Used
+The project implements a simple player-versus-dealer experience and uses JavaScript to manage game state and update the interface.
+
+## Technologies
+
 - HTML5
 - CSS3
 - JavaScript
 
-## Status
-Completed
+## Features
 
-## Contact
-Email: stefandb910@gmail.com
+- Basic player and dealer gameplay
+- Card and score display
+- Interactive controls
+- Client-side game logic
+
+## Run locally
+
+1. Clone or download the repository.
+2. Open `index.html in a modern browser.
+
+No build step is required for the current static implementation.
+
+## Learning outcomes
+
+- DOM selection and updates
+- Event handling
+- Basic game-state logic
+- Separating markup, styles and behaviour
+
+## Project status
+
+Completed learning project. Retained as part of my software-development portfolio.
