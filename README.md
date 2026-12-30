@@ -22,7 +22,7 @@ The project implements a simple player-versus-dealer experience and uses JavaScr
 ## Run locally
 
 1. Clone or download the repository.
-2. Open `index.html in a modern browser.
+2. Open `index.html` in a modern browser.
 
 No build step is required for the current static implementation.
 
